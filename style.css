@@ -1,0 +1,113 @@
+body {
+    font-family: comic sans ms;
+    font-size: min(18px);
+    background: rgb(165, 61, 61);
+    color: rgb(226, 208, 208);
+    padding: 20px;
+    border: 5px solid rgb(64, 110, 66);
+    min-height: 85vh;
+}
+h1 {
+    text-align: center;
+    background: green;
+    color: red;
+    font-size: 30px;
+    border-radius: 20px;
+}
+
+#tree {
+    position:relative;
+    margin: 16px auto;
+    display: block;
+    width: 900px;
+    max-width: 80vw;
+    height: auto;
+    padding: 20px;
+    margin-top: 20px;
+}
+#arbol {
+    align-items: center;
+    width: 120%;
+    height: 120%;
+}
+#tree.placing {
+    outline: 3px dashed gold;
+}
+.outline {
+    background: transparent;
+    color: inherit;
+}
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+#count {
+    position: absolute;
+    top: 20%;
+    left: 28%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    
+    font-size: 24px;
+   
+}
+#hangButton {
+    position: relative;
+    padding: 8px 16px;
+    left: 70%;
+    border-radius: 10px;
+    
+}
+* {
+    box-sizing: border-box;
+
+}
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0.1;
+}
+#picker img {
+    width: 86px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#picker input:checked + img {
+    border-color: rgb(94, 35, 24);
+    background: #e6be75;
+}
+#hint {
+    text-align: left;
+    font-size: 14px;
+    margin-top: 8px;
+}
+#writeBox {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgb(201, 167, 105);
+    color: rgb(226, 208, 208);
+    border: 5px solid rgb(64, 110, 66);
+    padding: 20px;
+    border-radius: 20px;
+}
